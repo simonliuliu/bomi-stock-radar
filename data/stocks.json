@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "中美太空股观察站 Pro",
-    "updated_at": "2026-12-10 22:08 CST",
+    "updated_at": "2026-12-11 22:44 CST",
     "notes": "价格、涨幅、区间位置已由自动脚本刷新；事件摘要仍为人工整理版。"
   },
   "stocks": [
@@ -14,13 +14,13 @@
         "商业航天",
         "SpaceX替代"
       ],
-      "price": 58.06,
-      "m1": -1.36,
-      "ytd": -23.6,
-      "y1": 8.67,
+      "price": 56.67,
+      "m1": -9.63,
+      "ytd": -25.42,
+      "y1": -1.48,
       "high52": 151.0,
       "low52": 42.12,
-      "drawdown": -61.55,
+      "drawdown": -62.47,
       "focus": 9.5,
       "ace": "强烈看多，核心主线之一，偏向持续累积筹码。",
       "events": [
@@ -28,7 +28,7 @@
         "股价接近52周高点。",
         "后续催化集中在火箭与卫星平台业务推进。"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "region": "US",
@@ -39,13 +39,13 @@
         "NASA",
         "高弹性"
       ],
-      "price": 10.25,
-      "m1": -14.87,
-      "ytd": -42.67,
-      "y1": -12.09,
+      "price": 9.87,
+      "m1": -16.43,
+      "ytd": -44.8,
+      "y1": -16.57,
       "high52": 46.75,
       "low52": 8.01,
-      "drawdown": -78.07,
+      "drawdown": -78.89,
       "focus": 8.7,
       "ace": "认可，偏题材与任务催化，适合跟踪但波动大。",
       "events": [
@@ -53,7 +53,7 @@
         "近期接近阶段高点。",
         "市场继续围绕月球任务与NASA合作预期交易。"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "region": "US",
@@ -64,13 +64,13 @@
         "SpaceX概念",
         "Proxy Trade"
       ],
-      "price": 72.22,
-      "m1": -24.38,
-      "ytd": -19.93,
-      "y1": -19.93,
+      "price": 69.0,
+      "m1": -27.74,
+      "ytd": -23.5,
+      "y1": -23.5,
       "high52": 97.0,
-      "low52": 69.01,
-      "drawdown": -25.55,
+      "low52": 68.17,
+      "drawdown": -28.87,
       "focus": 9.2,
       "ace": "长期看好，偏爱低位区间买入，视作SpaceX相关替代投资。",
       "events": [
@@ -78,7 +78,7 @@
         "自动刷新失败，保留旧数据：'NoneType' object is not subscriptable",
         "自动刷新失败，保留旧数据：'NoneType' object is not subscriptable"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "region": "US",
@@ -88,13 +88,13 @@
         "卫星直连手机",
         "高波动"
       ],
-      "price": 26.92,
-      "m1": -27.03,
-      "ytd": -67.75,
-      "y1": -63.04,
+      "price": 24.93,
+      "m1": -26.0,
+      "ytd": -70.13,
+      "y1": -68.46,
       "high52": 133.86,
       "low52": 22.5,
-      "drawdown": -79.89,
+      "drawdown": -81.38,
       "focus": 7.8,
       "ace": "板块重要成员，但不是当前最核心主推。",
       "events": [
@@ -102,7 +102,7 @@
         "长期逻辑仍然是手机直连卫星。",
         "执行风险高，波动大。"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "region": "US",
@@ -112,13 +112,13 @@
         "卫星通信",
         "偏稳健"
       ],
-      "price": 46.29,
-      "m1": 2.68,
-      "ytd": 160.64,
-      "y1": 160.79,
+      "price": 45.93,
+      "m1": -0.43,
+      "ytd": 158.61,
+      "y1": 143.53,
       "high52": 57.18,
       "low52": 16.3,
-      "drawdown": -19.05,
+      "drawdown": -19.67,
       "focus": 7.2,
       "ace": "基本面认可，但更偏稳健，不是最强弹性首选。",
       "events": [
@@ -126,7 +126,7 @@
         "近期涨幅强。",
         "更适合稳健型跟踪。"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "region": "US",
@@ -136,13 +136,13 @@
         "卫星遥感",
         "地缘冲突受益"
       ],
-      "price": 11.82,
-      "m1": -17.75,
-      "ytd": -42.09,
-      "y1": -7.94,
+      "price": 12.36,
+      "m1": -13.38,
+      "ytd": -39.44,
+      "y1": -4.48,
       "high52": 51.76,
       "low52": 9.71,
-      "drawdown": -77.16,
+      "drawdown": -76.12,
       "focus": 8.0,
       "ace": "有关注，但不是频道当前第一核心。",
       "events": [
@@ -150,7 +150,7 @@
         "近一年表现极强。",
         "估值弹性巨大。"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "region": "US",
@@ -160,13 +160,13 @@
         "卫星宽带",
         "通信"
       ],
-      "price": 70.31,
-      "m1": -5.46,
-      "ytd": 86.85,
-      "y1": 94.66,
+      "price": 67.77,
+      "m1": -9.47,
+      "ytd": 80.1,
+      "y1": 81.74,
       "high52": 93.03,
       "low52": 32.06,
-      "drawdown": -24.42,
+      "drawdown": -27.15,
       "focus": 7.6,
       "ace": "卫星通信方向的重要对照标的。",
       "events": [
@@ -174,7 +174,7 @@
         "卫星通信资产持续重估。",
         "一年表现非常强。"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "region": "CN",
@@ -195,8 +195,8 @@
       "focus": 8.9,
       "ace": "无直接观点；按板块地位看属于A股核心观察票。",
       "events": [
-        "自动刷新失败，保留旧数据：HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=25)",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "自动刷新失败，保留旧数据：HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=25)",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
       "date": "2026-12-10"
@@ -219,8 +219,8 @@
       "focus": 8.6,
       "ace": "无直接观点；适合作为A股运营侧核心代表。",
       "events": [
-        "自动刷新失败，保留旧数据：HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=25)",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "自动刷新失败，保留旧数据：HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=25)",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
       "date": "2026-12-10"
@@ -243,8 +243,8 @@
       "focus": 7.8,
       "ace": "无直接观点；更偏军工电子链高弹性分支。",
       "events": [
-        "自动刷新失败，保留旧数据：HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=25)",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "自动刷新失败，保留旧数据：HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=25)",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
       "date": "2026-12-10"
