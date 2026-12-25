@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "中美太空股观察站 Pro",
-    "updated_at": "2026-12-24 13:49 CST",
+    "updated_at": "2026-12-25 13:39 CST",
     "notes": "价格、涨幅、区间位置已由自动脚本刷新；事件摘要仍为人工整理版。"
   },
   "stocks": [
@@ -185,13 +185,13 @@
         "卫星互联网",
         "A股龙头"
       ],
-      "price": 47.19,
-      "m1": -0.55,
-      "ytd": -50.29,
-      "y1": -21.48,
+      "price": 46.45,
+      "m1": 1.8,
+      "ytd": -51.07,
+      "y1": -36.12,
       "high52": 127.76,
       "low52": 44.92,
-      "drawdown": -63.06,
+      "drawdown": -63.64,
       "focus": 8.9,
       "ace": "无直接观点；按板块地位看属于A股核心观察票。",
       "events": [
@@ -199,7 +199,7 @@
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     },
     {
       "region": "CN",
@@ -209,13 +209,13 @@
         "卫星运营",
         "卫星互联网"
       ],
-      "price": 19.79,
-      "m1": 0.1,
-      "ytd": -44.57,
-      "y1": -15.72,
+      "price": 19.42,
+      "m1": 1.15,
+      "ytd": -45.6,
+      "y1": -24.47,
       "high52": 53.85,
       "low52": 18.67,
-      "drawdown": -63.25,
+      "drawdown": -63.94,
       "focus": 8.6,
       "ace": "无直接观点；适合作为A股运营侧核心代表。",
       "events": [
@@ -223,7 +223,7 @@
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     },
     {
       "region": "CN",
@@ -233,13 +233,13 @@
         "航天电子",
         "军工配套"
       ],
-      "price": 11.17,
-      "m1": -0.53,
-      "ytd": -47.56,
-      "y1": -30.32,
+      "price": 10.98,
+      "m1": 0.37,
+      "ytd": -48.45,
+      "y1": -40.94,
       "high52": 32.22,
       "low52": 10.53,
-      "drawdown": -65.33,
+      "drawdown": -65.92,
       "focus": 7.8,
       "ace": "无直接观点；更偏军工电子链高弹性分支。",
       "events": [
@@ -247,7 +247,7 @@
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     },
     {
       "region": "CN",
@@ -258,13 +258,13 @@
         "空天信息",
         "低空经济"
       ],
-      "price": 27.03,
-      "m1": -1.67,
-      "ytd": -54.18,
-      "y1": -43.26,
+      "price": 27.28,
+      "m1": 1.64,
+      "ytd": -53.75,
+      "y1": -47.49,
       "high52": 99.94,
       "low52": 25.85,
-      "drawdown": -72.95,
+      "drawdown": -72.7,
       "focus": 7.3,
       "ace": "无直接观点；偏产业应用逻辑。",
       "events": [
@@ -272,7 +272,7 @@
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     },
     {
       "region": "CN",
@@ -282,13 +282,13 @@
         "遥感软件",
         "弱势股"
       ],
-      "price": 0.82,
-      "m1": -78.07,
-      "ytd": -97.48,
-      "y1": -96.84,
+      "price": 0.59,
+      "m1": -85.75,
+      "ytd": -98.19,
+      "y1": -97.98,
       "high52": 49.8,
-      "low52": 0.8,
-      "drawdown": -98.96,
+      "low52": 0.58,
+      "drawdown": -99.25,
       "focus": 5.3,
       "ace": "无直接观点；当前明显弱于板块。",
       "events": [
@@ -296,7 +296,7 @@
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     },
     {
       "region": "CN",
@@ -306,13 +306,13 @@
         "卫星应用",
         "中位修复"
       ],
-      "price": 9.59,
-      "m1": 1.8,
-      "ytd": -49.58,
-      "y1": -42.51,
+      "price": 9.27,
+      "m1": 3.11,
+      "ytd": -51.26,
+      "y1": -48.07,
       "high52": 25.86,
       "low52": 8.79,
-      "drawdown": -62.92,
+      "drawdown": -64.15,
       "focus": 6.7,
       "ace": "无直接观点；中位梯队观察样本。",
       "events": [
@@ -320,7 +320,7 @@
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "自动刷新失败，保留旧数据：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     }
   ]
 }
